@@ -1,0 +1,2 @@
+# rs485pipe-stm32gcc
+基于linux-gcc开发环境的STM32F407实现rs485传感器数据采集并通过4g模块推送上云
